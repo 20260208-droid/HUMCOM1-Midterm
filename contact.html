@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header, footer {
+  background: #343a40;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+nav {
+  background: #ddd;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+nav a.active {
+  color: #343a40;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 20px;
+}
+
+.content-box {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  border-radius: 10px;
+  border-top: 8px solid #343a40;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow-y: auto;
+}
+
+img.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #343a40;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+img.profile-img:hover {
+  transform: scale(1.05);
+}
+
+h2 {
+  margin: 10px 0;
+}
+
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #343a40;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #495057;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Domingo's Midterm Portfolio</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="contact.html" class="active">Contact</a>
+</nav>
+
+<main>
+  <div class="content-box">
+    <img src="ngik.jpeg" alt="Jhazianne Profile" class="profile-img">
+    <h2>Contact Me</h2>
+
+    <form>
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <textarea rows="5" placeholder="Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+  </div>
+</main>
+
+<footer>
+  © 2026 Developed by Domingo | HUMCOM1 Midterm
+</footer>
+
+</body>
+</html>
